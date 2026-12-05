@@ -1,5 +1,27 @@
 {
-	// 80 char guide is what most of the code uses
-	// 62 char guide is for the puzzle starter and solution code
-	"wrap_guides": [62, 80],
+  // 80 char guide is what most of the code uses
+  // 62 char guide is for the puzzle starter and solution code
+  "wrap_guides": [62, 80],
+
+  "formatter": {
+    "external": {
+      "command": "dprint",
+      "arguments": ["fmt", "--stdin", "{buffer_path}"],
+    },
+  },
+
+  "languages": {
+    "TypeScript": {
+      "language_servers": ["dprint", "vtsls", "hackatime"],
+      "formatter": "language_server"
+    },
+    "JavaScript": {
+      "language_servers": ["dprint", "vtsls", "hackatime"],
+      "formatter": "language_server"
+    },
+    "Svelte": {
+      "language_servers": ["dprint", "svelte-language-server", "hackatime"],
+      "formatter": "language_server"
+    },
+  },
 }
